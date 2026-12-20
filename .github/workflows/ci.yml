@@ -89,7 +89,7 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/playwright:v1.65.1
+      image: mcr.microsoft.com/playwright:v1.66.0
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
